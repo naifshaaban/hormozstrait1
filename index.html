@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>السؤال الخاطئ حول وقف إطلاق النار في إيران — نايف شعبان</title>
+  <meta name="description" content="بناءً على أطروحات نايف شعبان — منتدى الاستقلال للدراسات السياسية والاستراتيجية" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@300;400;600;700;900&family=Noto+Kufi+Arabic:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --ink:        #1a1410;
+      --parchment:  #faf7f0;
+      --warm-white: #f5f0e8;
+      --gold:       #b8860b;
+      --gold-light: #d4a843;
+      --gold-pale:  #f0dfa0;
+      --rust:       #8b3a1a;
+      --deep-navy:  #0e1a2b;
+      --slate:      #3a4a5c;
+      --border:     #d4c8a8;
+      --text-main:  #2c2416;
+      --text-muted: #6b5e47;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: var(--parchment);
+      color: var(--text-main);
+      font-family: 'Amiri', serif;
+      font-size: 19px;
+      line-height: 1.95;
+      direction: rtl;
+      text-align: right;
+    }
+
+    /* HEADER */
+    header {
+      background: var(--deep-navy);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        repeating-linear-gradient(60deg, transparent, transparent 38px, rgba(180,140,40,0.06) 38px, rgba(180,140,40,0.06) 39px),
+        repeating-linear-gradient(-60deg, transparent, transparent 38px, rgba(180,140,40,0.06) 38px, rgba(180,140,40,0.06) 39px);
+      pointer-events: none;
+    }
+    .header-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 48px 32px 40px;
+    }
+    .forum-name-ar {
+      font-family: 'Noto Kufi Arabic', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 4px;
+    }
+    .forum-name-en {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      color: rgba(212,168,67,0.65);
+    }
+    .header-divider {
+      width: 72px;
+      height: 2px;
+      background: linear-gradient(to left, var(--gold), transparent);
+      margin: 14px 0 10px;
+    }
+    .header-tagline {
+      font-family: 'Cairo', sans-serif;
+      font-size: 12px;
+      color: rgba(255,255,255,0.38);
+      font-weight: 300;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(170deg, #0e1a2b 0%, #1a2e47 55%, #1c1008 100%);
+      padding: 80px 32px 72px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(to right, transparent, var(--gold), transparent);
+    }
+    .hero-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+      animation: fadeUp 0.7s ease both;
+    }
+    .article-category {
+      font-family: 'Cairo', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      margin-bottom: 22px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .article-category::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to left, rgba(180,140,40,0.4), transparent);
+    }
+    .article-title {
+      font-family: 'Amiri', serif;
+      font-size: clamp(30px, 5vw, 52px);
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.3;
+      margin-bottom: 24px;
+      text-shadow: 0 2px 20px rgba(0,0,0,0.4);
+    }
+    .article-subtitle {
+      font-family: 'Cairo', sans-serif;
+      font-size: 14px;
+      font-weight: 300;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 36px;
+      font-style: italic;
+    }
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .meta-author {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--gold-light);
+    }
+    .meta-sep { width: 4px; height: 4px; border-radius: 50%; background: var(--gold); opacity: 0.5; }
+    .meta-date {
+      font-family: 'Cairo', sans-serif;
+      font-size: 13px;
+      color: rgba(255,255,255,0.4);
+      font-weight: 300;
+    }
+
+    /* MAIN */
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 72px 32px 60px;
+      animation: fadeUp 0.7s 0.15s ease both;
+    }
+
+    .lead {
+      font-size: 21px;
+      line-height: 2;
+      color: var(--text-main);
+      border-right: 3px solid var(--gold);
+      padding-right: 24px;
+      margin-bottom: 48px;
+      font-style: italic;
+    }
+
+    p {
+      margin-bottom: 24px;
+      text-align: justify;
+      text-justify: inter-word;
+    }
+
+    h2 {
+      font-family: 'Noto Kufi Arabic', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--deep-navy);
+      margin: 56px 0 24px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+    h2::after {
+      content: '';
+      position: absolute;
+      bottom: -1px; right: 0;
+      width: 60px; height: 2px;
+      background: var(--gold);
+    }
+
+    h3 {
+      font-family: 'Cairo', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--rust);
+      margin: 32px 0 12px;
+    }
+
+    strong { font-weight: 700; color: var(--ink); }
+
+    .pull-quote {
+      background: linear-gradient(135deg, #f7f1e0, #ede4c8);
+      border-right: 4px solid var(--gold);
+      padding: 24px 28px 24px 44px;
+      margin: 40px 0;
+      border-radius: 2px;
+      font-size: 18px;
+      font-style: italic;
+      color: var(--ink);
+      position: relative;
+    }
+    .pull-quote::before {
+      content: '\275D';
+      font-size: 52px;
+      line-height: 1;
+      color: var(--gold-pale);
+      position: absolute;
+      top: -6px; left: 16px;
+      font-family: Georgia, serif;
+    }
+
+    .phase-block {
+      margin: 28px 0;
+      padding: 20px 24px;
+      background: var(--warm-white);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+    }
+    .phase-block-title {
+      font-family: 'Cairo', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--deep-navy);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .phase-badge {
+      background: var(--deep-navy);
+      color: var(--gold-light);
+      font-size: 10px;
+      padding: 2px 8px;
+      border-radius: 2px;
+      font-family: 'Cairo', sans-serif;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* TABLE */
+    .table-wrapper {
+      overflow-x: auto;
+      margin: 44px 0;
+      border-radius: 4px;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: 'Cairo', sans-serif;
+      font-size: 13.5px;
+      min-width: 620px;
+    }
+    thead { background: var(--deep-navy); color: #fff; }
+    thead th {
+      padding: 14px 16px;
+      text-align: right;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      font-size: 12px;
+    }
+    thead th:first-child { color: var(--gold-light); }
+    tbody tr { border-bottom: 1px solid var(--border); transition: background 0.2s; }
+    tbody tr:hover { background: #f5edd8; }
+    tbody tr:nth-child(even) { background: var(--warm-white); }
+    tbody tr:nth-child(even):hover { background: #f5edd8; }
+    td {
+      padding: 13px 16px;
+      vertical-align: top;
+      line-height: 1.65;
+      color: var(--text-main);
+    }
+    td:first-child {
+      font-weight: 700;
+      color: var(--deep-navy);
+      white-space: nowrap;
+      font-size: 12.5px;
+    }
+
+    /* REFERENCES */
+    .references-section {
+      margin-top: 72px;
+      padding-top: 36px;
+      border-top: 2px solid var(--border);
+    }
+    .references-title {
+      font-family: 'Noto Kufi Arabic', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      letter-spacing: 0.04em;
+    }
+    .ref-list { list-style: none; }
+    .ref-list li {
+      font-size: 13.5px;
+      line-height: 1.8;
+      color: var(--text-muted);
+      padding: 8px 0;
+      border-bottom: 1px dotted var(--border);
+      display: flex;
+      gap: 12px;
+    }
+    .ref-list li:last-child { border-bottom: none; }
+    .ref-num {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 700;
+      color: var(--gold);
+      font-size: 12px;
+      min-width: 26px;
+      flex-shrink: 0;
+      padding-top: 3px;
+    }
+    .ref-list a { color: var(--gold); text-decoration: none; word-break: break-all; }
+    .ref-list a:hover { text-decoration: underline; }
+
+    /* FOOTER */
+    footer {
+      background: var(--deep-navy);
+      color: rgba(255,255,255,0.6);
+      padding: 56px 32px 40px;
+    }
+    .footer-inner { max-width: 780px; margin: 0 auto; }
+    .footer-divider-gold {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(to right, var(--gold), transparent);
+      margin-bottom: 48px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+    .footer-col-title {
+      font-family: 'Cairo', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 14px;
+    }
+    .footer-col p {
+      font-family: 'Cairo', sans-serif;
+      font-size: 13px;
+      line-height: 1.9;
+      color: rgba(255,255,255,0.48);
+      margin-bottom: 0;
+    }
+
+    /* Substack CTA */
+    .substack-cta {
+      text-align: center;
+      margin: 48px 0;
+    }
+    .substack-label {
+      font-family: 'Cairo', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      color: rgba(255,255,255,0.32);
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .substack-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      background: linear-gradient(135deg, #1a2e47, #0e1a2b);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      text-decoration: none;
+      padding: 18px 40px;
+      border-radius: 2px;
+      font-family: 'Cairo', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      transition: all 0.3s;
+      box-shadow: 0 0 20px rgba(180,140,40,0.1);
+      letter-spacing: 0.02em;
+    }
+    .substack-link:hover {
+      background: linear-gradient(135deg, #223855, #152334);
+      box-shadow: 0 0 36px rgba(180,140,40,0.28);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    /* Counter */
+    .counter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 22px 0 0;
+      border-top: 1px solid rgba(255,255,255,0.07);
+      margin-top: 32px;
+    }
+    .counter-label {
+      font-family: 'Cairo', sans-serif;
+      font-size: 12px;
+      color: rgba(255,255,255,0.3);
+      letter-spacing: 0.04em;
+    }
+    #visit-count {
+      font-family: 'Cairo', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold-light);
+      min-width: 36px;
+      text-align: center;
+    }
+
+    .footer-bottom {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-bottom span {
+      font-family: 'Cairo', sans-serif;
+      font-size: 11.5px;
+      color: rgba(255,255,255,0.22);
+    }
+
+    /* ANIMATION */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 640px) {
+      body { font-size: 17px; }
+      main { padding: 48px 20px; }
+      .hero { padding: 52px 20px; }
+      .header-inner { padding: 30px 20px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+      table { font-size: 12px; }
+      td { padding: 10px; }
+      thead th { padding: 10px; }
+      .substack-link { font-size: 14px; padding: 14px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="forum-name-ar">منتدى الاستقلال للدراسات السياسية والاستراتيجية</div>
+    <div class="forum-name-en">Istiqlal Forum for Political &amp; Strategic Studies — IFSS Damascus</div>
+    <div class="header-divider"></div>
+    <div class="header-tagline">مشروع النماذج التراثية العربية التطبيقية</div>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="article-category">تحليل جيوسياسي</div>
+    <h1 class="article-title">السؤال الخاطئ حول وقف إطلاق النار في إيران</h1>
+    <p class="article-subtitle">بناءً على أطروحات نايف شعبان — نظرية التوظيف الجيوسياسي</p>
+    <div class="article-meta">
+      <span class="meta-author">نايف شعبان</span>
+      <span class="meta-sep"></span>
+      <span class="meta-date">١٠ أبريل ٢٠٢٦</span>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<main>
+
+  <p class="lead">في فجر الثامن من أبريل 2026، ومع دخول وقف إطلاق النار المؤقت بين الولايات المتحدة وإسرائيل وإيران حيز التنفيذ لمدة أسبوعين، انشغلت الأوساط السياسية والإعلامية بسؤال واحد مهيمن: <strong>«هل ستصمد هذه الهدنة؟»</strong></p>
+
+  <h2>مقدمة: ما وراء الهدنة — فخ السؤال السطحي</h2>
+
+  <p>تفرعت عن هذا السؤال محاور فرعية حول مدى شمولية الاتفاق للجبهة اللبنانية، ومستقبل الملاحة في مضيق هرمز، ودور الضمانات الدولية والوساطة الباكستانية. لكن، وبالاستناد إلى إطار تحليلي أعمق، مستلهم من «نظرية التوظيف الجيوسياسي» (Geopolitical Instrumentalization Theory)، يتضح أن هذا السؤال، على أهميته الظاهرية، هو في جوهره <strong>«السؤال الخاطئ»</strong>.</p>
+
+  <p>إن الانشغال بمتانة الهدنة أو هشاشتها، أو حتى بتفاصيل بنودها، هو انشغال بـ «العرض» لا بـ «المرض»، وبـ «الأداة» لا بـ «الهندسة» الكبرى التي تُعاد صياغة المنطقة وفقاً لها. ففي عالم السياسة الدولية، لا تُقاس الصراعات بنتائج المعارك الميدانية أو بوقف إطلاق النار المؤقت فحسب، بل بمدى نجاحها في فرض «بيئات تفاعلية» جديدة تُنتج نتائج هيكلية طويلة الأمد، وتُعيد تعريف قواعد اللعبة.</p>
+
+  <div class="pull-quote">الهدنة الحالية ليست «استراحة محارب» عفوية، بل هي «فصل إجرائي» (Procedural Chapter) في مسرحية جيوسياسية أوسع، تهدف إلى إعادة تعريف «حق المنفعة» في الممرات الدولية، وتغيير طبيعة «مفاتيح الحرب» ذاتها.</div>
+
+  <p>تتجاوز هذه المقالة التحليل السطحي للأحداث لتكشف عن الأبعاد الهيكلية العميقة التي تُشكّل المشهد الحالي. سنستعرض كيف تُوظف الأزمات والصراعات، وحتى الهدن، كأدوات في يد القوى المهيمنة لتحقيق أهداف استراتيجية تتجاوز النوايا المعلنة للأطراف الفاعلة. وسننتقل من منطق القوة البحرية التقليدي (مدرسة ماهان) إلى منطق السيادة اللوجستية والرقمية (مدرسة الشيباني)، لنفهم من يملك حق صياغة قواعد المرور والتحكم في شبكات التسوية العالمية في القرن الحادي والعشرين.</p>
+
+  <h2>أولاً: نظرية التوظيف الجيوسياسي — الهندسة الخفية للصراعات</h2>
+
+  <p>لفهم المشهد الحالي، لا بد من الغوص في «نظرية التوظيف الجيوسياسي» (Geopolitical Instrumentalization Theory — GIT)، وهي إطار تحليلي لتفسير كيفية عمل القوى المهيمنة في تشكيل الواقع الإقليمي والدولي. هذه النظرية تختلف جوهرياً عن «نظرية المؤامرة» الشائعة. فبينما تفترض المؤامرة وجود «غرفة سرية» يجلس فيها أشخاص ويرسمون خططاً واعية ومباشرة، فإن نظرية التوظيف الجيوسياسي ترى أن القوى المهيمنة الكبرى لا تحتاج بالضرورة إلى «إدارة مباشرة» أو «تنسيق واعٍ» مع الأطراف الإقليمية. بدلاً من ذلك، هي تملك القدرة على «تهيئة بيئات تفاعلية» (Interactive Environments) تنتج النتائج التي تريدها تلقائياً، حتى عندما تعارضها الأطراف الأخرى ظاهرياً، وحتى عندما لا تدرك هذه الأطراف أنها تخدم هدفاً لم تختره.</p>
+
+  <p>الفارق الجوهري هنا يكمن بين «النية الواعية» و«البنية الهيكلية». المؤامرة تحتاج نية واعية وتنسيقاً مباشراً، بينما التوظيف يعتمد على بنية هيكلية تُفرز نتائجها بمعزل عن النوايا الفردية للأطراف. إنها أشبه بـ «خوارزمية» (Algorithm) جيوسياسية تُشغل الفاعلين الإقليميين كـ «عناصر» (Elements) في نظام أكبر، حيث يتصرفون تلقائياً بما يخدم «الهندسة الكبرى» (Grand Engineering) دون وعي كامل بذلك، أو حتى وهم المقاومة.</p>
+
+  <p>تُقسم نظرية التوظيف الجيوسياسي «دورة حياة الأداة» (Life Cycle of an Instrument) إلى ثلاث مراحل رئيسية:</p>
+
+  <div class="phase-block">
+    <div class="phase-block-title"><span class="phase-badge">المرحلة الأولى</span>التوظيف الإيجابي — Positive Instrumentalization</div>
+    <p>في هذه المرحلة، تُستخدم الأداة (كيان إقليمي، حركة، أيديولوجيا) لتحقيق أهداف استراتيجية للقوى المهيمنة. قد يكون هذا التوظيف غير مباشر، حيث تُستغل البنية الأيديولوجية أو المصالح الذاتية للأداة لدفعها نحو نتائج تخدم الهندسة الكبرى. في سياق إيران، أرى أن المشروع الإيراني، منذ عام 1979، ورغم رفعه راية مقاومة الهيمنة الأمريكية-الإسرائيلية، قد أدى وظيفة موضوعية في تفكيك الدول الوطنية العربية (من العراق إلى سوريا ولبنان واليمن)، وتعميق الانقسامات الطائفية، واستنزاف المجتمعات في حروب جانبية.</p>
+    <p style="margin-bottom:0">هذه النتائج، بغض النظر عن النوايا الإيرانية، خدمت الهندسة الإقليمية الأمريكية-الإسرائيلية من خلال إضعاف الكيانات المركزية وخلق فراغات تُملأ لاحقاً. لقد كانت إيران، بـ «وظيفتها الموضوعية» (Objective Function) كما يسميها المفكر عبد الوهاب المسيري، أداة فعالة في إعادة رسم خريطة الشرق الأوسط، وتبرير الوجود العسكري الأمريكي، وتمهيد الطريق لمشاريع التطبيع الإقليمية.</p>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-block-title"><span class="phase-badge">المرحلة الثانية</span>التوظيف السلبي — Negative Instrumentalization</div>
+    <p style="margin-bottom:0">بعد أن تستنفد الأداة وظيفتها الإيجابية، وتُحقق الأهداف المرجوة منها، فإنها تتحول من «أصل» (Asset) إلى «عبء» (Liability). في هذه المرحلة، تبدأ الأداة في عرقلة المرحلة التالية من الهندسة الكبرى. في الحالة الإيرانية، بعد أن اكتملت مهمتها الوظيفية في تفكيك المنطقة وتمهيد الطريق للمشروع الإبراهيمي، لم تعد «محور مقاومة مفيداً»، بل أصبحت «برنامجاً نووياً يهدد التوازن»، وتمددها الإقليمي بات يعيق الممرات اللوجستية الجديدة. هذا التحول من أصل إلى عبء يبرر الانتقال إلى المرحلة الثالثة.</p>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-block-title"><span class="phase-badge">المرحلة الثالثة</span>مرحلة التخلص — Disposal Phase</div>
+    <p style="margin-bottom:0">هذه هي المرحلة التي نشهدها حالياً. بعد أن تُصبح الأداة عبئاً، يتم «التخلص» منها. هذا التخلص لا يعني بالضرورة تدميراً كاملاً، بل قد يكون «إزاحة» أو «تحجيماً» يضمن عدم عرقلتها للمشاريع الجديدة. الحرب الحالية على إيران، التي بدأت في يونيو 2025 وتصاعدت في فبراير 2026، ليست نتيجة فشل إيران، بل هي نتيجة «نجاحها» في أداء دورها الوظيفي التاريخي. لقد أدت إيران دورها في تفكيك المنطقة، والآن حان وقت إزاحتها لتمكين المرحلة التالية من الهندسة الكبرى. الهدنة الحالية، في هذا السياق، ليست نهاية الصراع، بل هي جزء لا يتجزأ من هذه المرحلة، تُستخدم لترسيخ واقع جديد وتبرير خطوات لاحقة.</p>
+  </div>
+
+  <h2>ثانياً: الهدنة كأداة في مرحلة التخلص — شرعنة التدويل وتغيير قواعد اللعبة</h2>
+
+  <p>إن الهدنة المؤقتة في أبريل 2026، وما صاحبها من مفاوضات وضمانات دولية، يجب أن تُقرأ كـ «أداة» في يد القوى المهيمنة لتسهيل مرحلة التخلص من إيران كـ «أداة» سابقة، وتمهيداً لفرض نظام جيوسياسي جديد. يمكن تحليل وظيفة هذه الهدنة من عدة زوايا:</p>
+
+  <h3>شرعنة تدويل الممرات الاستراتيجية</h3>
+  <p>لقد كشفت الحرب الأخيرة عن هشاشة الممرات البحرية التقليدية، لا سيما مضيق هرمز وباب المندب. فبينما كانت إيران تغلق هرمز، والميليشيات الحوثية تهدد الملاحة في باب المندب، كانت هذه الأفعال، بغض النظر عن النوايا المعلنة، تُقدم «مبرراً موضوعياً» (Objective Justification) لـ «تدويل» هذه الممرات أو فرض «نظام حوكمة» (Governance System) جديد عليها. الهدنة، بضماناتها الدولية وقرارات مجلس الأمن المرتقبة، تهدف إلى نقل إدارة هذه الممرات من السيادة الوطنية للدول المشاطئة إلى «إدارة المنظومة الدولية» التي تُصاغ قواعدها من قبل القوى الكبرى. هذا التحول ليس مجرد إجراء أمني، بل هو إعادة تعريف لمفهوم السيادة على الممرات الحيوية.</p>
+
+  <h3>اختبار «عدم الأهلية السيادية»</h3>
+  <p>الهدنة تضع طهران أمام اختبار حاسم: هل تستطيع السيطرة على وكلائها وميليشياتها في المنطقة، لا سيما في لبنان؟ الخلافات المبكرة حول شمولية الهدنة للجبهة اللبنانية ليست مجرد «تفسيرات متباينة»، بل هي جزء من «البيئة التفاعلية» التي تُهيئها القوى المهيمنة. إذا فشلت طهران في لجم التصعيد من قبل حزب الله أو غيره من الفاعلين، فإن ذلك سيُقدم «دليلاً» على «عدم أهليتها السيادية» (Sovereign Ineligibility) لإدارة هذه الجبهات، مما يبرر لاحقاً «جراحة كبرى» (Major Surgery) أو فرض قواعد اشتباك جديدة تُقلص من نفوذها. الهدنة هنا ليست لإنهاء الصراع، بل لـ «تحديد» (Delimiting) مساحات السيطرة والنفوذ، وتبرير التدخلات المستقبلية.</p>
+
+  <h3>تسريع ولادة الممرات اللوجستية البديلة</h3>
+  <p>لقد أدت الحرب، وبشكل خاص إغلاق مضيق هرمز من قبل إيران، وظيفة حاسمة في تسريع ولادة «ممر الهند-الشرق الأوسط-أوروبا» (IMEC). هذا الممر، الذي تم الإعلان عنه في قمة العشرين بنيودلهي في سبتمبر 2023، ليس مجرد خط تجاري، بل هو «نظام مقابل نظام» (System vs. System)، يمثل الرد الأمريكي على مبادرة الحزام والطريق الصينية. إغلاق هرمز، بغض النظر عن النوايا الإيرانية، أثبت للعالم — وللصين تحديداً — أن الممرات البحرية التقليدية «غير موثوقة»، مما حوّل الممر البري عبر إسرائيل من «طموح سياسي» إلى «ضرورة لوجستية» وجودية للاقتصاد العالمي. الهدنة، بوقفها المؤقت للقتال، تمنح الوقت اللازم لترسيخ هذا الواقع الجديد، وتثبيت البنى التحتية للممرات البديلة.</p>
+
+  <h2>ثالثاً: صراع المفاتيح — من قوة الأسطول إلى سيادة المنصات</h2>
+
+  <p>إن فهم «مفاتيح الحرب» في القرن الحادي والعشرين يتطلب تجاوز المنطق التقليدي للقوة العسكرية المادية. لقد شهدنا تحولاً جذرياً في مفهوم «السيطرة» على الممرات الاستراتيجية:</p>
+
+  <h3>منطق ماهان — القرن التاسع عشر</h3>
+  <p>كان الأدميرال الأمريكي ألفريد ماهان يرى أن «من يسيطر على البحر يسيطر على العالم»، وأن «المضيق» هو نقطة التحكم التجاري-العسكري. في هذا المنطق، من يملك الأسطول الأقوى يملك المضيق. هذا المنطق، الذي بنت عليه الولايات المتحدة سياستها البحرية وقواعدها العسكرية حول المضائق الاستراتيجية، كان سائداً في القرن الماضي. إيران، بإغلاقها هرمز، كانت تتصرف وفق هذا المنطق، ظناً منها أنها تملك «مفتاح الحرب».</p>
+
+  <h3>منطق الشيباني — القرن الحادي والعشرون</h3>
+  <p>لكن المفتاح الحقيقي اليوم ليس في قوة الأسطول فحسب، بل في «حق المنفعة» وصياغة قواعد المرور والتحكم في المنصات الرقمية واللوجستية. هنا يبرز فكر الفقيه المسلم محمد بن الحسن الشيباني (ت. 189 هـ / 805 م)، الذي كتب «كتاب السير الكبير» قبل ألف عام من ماهان. الشيباني لم يكتب عن استراتيجية عسكرية، بل عن «فقه» الفضاء الذي يقع بين الكيانات السياسية، حيث ميز بين أحكام الأراضي ذات السيادة الكاملة وأحكام طرق التجارة والممرات. السؤال الذي طرحه الشيباني هو: <strong>«من يملك حق المنفعة في الممر؟»</strong> وليس «من يملك القوة الكافية للسيطرة عليه؟»</p>
+
+  <p>هذا التمييز جوهري. ففي فقه الشيباني، الهدنة تُبنى على «مصلحة موثوقة» (Reliable Interest) ومتبادلة، وشرط الموثوقية هو «القدرة على الالتزام»، وهي قدرة لا تتوفر لمن لا يملك استقلالية قراره. هذا يعني أن «السيادة» الحقيقية اليوم ليست في التحكم المادي بالمضيق، بل في القدرة على صياغة قواعد المرور، والتحكم في «بروتوكولات التسوية» (Settlement Protocols) التي تُجرى عليها المعاملات التجارية.</p>
+
+  <div class="pull-quote">«السيادة» الحقيقية اليوم ليست في التحكم المادي بالمضيق، بل في القدرة على صياغة قواعد المرور، والتحكم في «بروتوكولات التسوية» التي تُجرى عليها المعاملات التجارية.</div>
+
+  <p>لقد أدت حرب أكتوبر 1973 إلى ولادة نظام «البترودولار» (Petrodollar)، حيث أصبحت التسوية النهائية للمعاملات التجارية العالمية تتم بالدولار، مقابل ضمان أمني أمريكي. هذا النظام كان قائماً على ثلاثة عناصر: النفط المسعر بالدولار، الفوائض التي تعود إلى سندات الخزانة الأمريكية، وإطار أمني يحمي الترتيب. لكن هذا النظام بدأ يتآكل مع «تشقق البترودولار» (Petrodollar Fissure) في فبراير 2022، عندما جمدت الولايات المتحدة وحلفاؤها ثلاثمائة مليار دولار من الاحتياطيات الروسية المودعة في النظام المالي الغربي. هذا الإجراء كشف أن الاحتياطي الدولاري ليس «ملكاً مطلقاً» للدولة، بل هو «وديعة مشروطة» بعلاقتها السياسية مع واشنطن وبرلين وباريس. كما كشف أن نظام SWIFT ليس مجرد شبكة تقنية، بل هو «أداة سياسية» تتحكم في من يستطيع الدفع لمن.</p>
+
+  <p>هذا التآكل دفع الدول إلى التفكير في البدائل، وتنوع احتياطياتها بعيداً عن الدولار، وتسريع برامج العملات الرقمية للبنوك المركزية (CBDCs) كبديل لـ SWIFT. لكن المفتاح الحقيقي في القرن الحادي والعشرين، الذي يحل محل التحكم في تسعير النفط بالدولار، هو «من يملك البنية التحتية التي تُجرى عليها التسويات؟» هذه البنية لها ثلاثة أوجه:</p>
+
+  <div class="phase-block">
+    <div class="phase-block-title"><span class="phase-badge">الوجه الأول</span>منصة التسوية</div>
+    <p style="margin-bottom:0">مثل SWIFT وبدائلها، حيث يملك طرف معين مفاتيح كل منصة تسوية.</p>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-block-title"><span class="phase-badge">الوجه الثاني</span>العملات الرقمية للبنوك المركزية — CBDCs</div>
+    <p style="margin-bottom:0">التي تتسابق عليها القوى الكبرى ليس لكونها أكثر كفاءة، بل لأن من يصيغ بروتوكول التسوية يحدد حدود من يُسمح له بالدفع لمن.</p>
+  </div>
+
+  <div class="phase-block">
+    <div class="phase-block-title"><span class="phase-badge">الوجه الثالث</span>الممرات اللوجستية الرقمية</div>
+    <p style="margin-bottom:0">مثل ممر IMEC، الذي ليس مجرد سكة حديد، بل هو بنية تحتية من الألياف البصرية ومراكز البيانات والعقد اللوجستية التي ستكون عصب التسوية التجارية للنصف الثاني من هذا القرن.</p>
+  </div>
+
+  <p>من يملك هذه البنية الثلاثية الأبعاد — منصة التسوية، مسار البيانات، والممر اللوجستي — هو من يملك «مفاتيح الحرب» في القرن الحادي والعشرين. هنا يدخل منطق الشيباني، حيث من يصيغ قواعد «حق المنفعة» في الممر، وليس من يملك الأسطول، هو من يملك المفتاح الحقيقي.</p>
+
+  <h2>رابعاً: هندسة الفراغ القادم — الهدنة كـ «إعادة ضبط» للعبة الكبرى</h2>
+
+  <p>إن الهدنة الحالية، وما يتبعها من مفاوضات، ليست محاولة لـ «ملء فراغ» (Filling a Vacuum) بل هي جزء من عملية «هندسة فراغ» (Engineering a Vacuum) سياسي ولوجستي، سيُملأ لاحقاً بنظام مُصمم مسبقاً. هذا يتوافق مع مفهوم «الانفراد بالملك» لابن خلدون، حيث يتخلص المنتصر من شركائه الذين أعانوه على الوصول، لا لأنهم خانوه، بل لأن الحاجة إليهم انقضت. إيران، التي أدت دورها في الهندسة الكبرى، يتم الآن التخلص منها كأداة، والهدنة هي جزء من هذه العملية.</p>
+
+  <p>يمكن تلخيص التحول في المشهد الجيوسياسي الذي تُسرعه الهدنة الحالية في الجدول التالي:</p>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>وجه المقارنة</th>
+          <th>المنطق التقليدي (قبل 2022)</th>
+          <th>المنطق الجيوسياسي الجديد (بعد 2022)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>طبيعة الصراع</td>
+          <td>صراع عسكري-أمني للسيطرة على الموارد</td>
+          <td>هندسة جيوسياسية لإعادة تعريف السيادة اللوجستية</td>
+        </tr>
+        <tr>
+          <td>هدف الهدنة</td>
+          <td>وقف القتال والبحث عن حلول سياسية</td>
+          <td>إعادة تموضع القوى واختبار «الأدوات» في بيئة تفاعلية</td>
+        </tr>
+        <tr>
+          <td>مضيق هرمز</td>
+          <td>ورقة ضغط إيرانية لرفع العقوبات</td>
+          <td>أداة لشرعنة الممرات البديلة (IMEC) وإثبات عدم موثوقية الممرات التقليدية</td>
+        </tr>
+        <tr>
+          <td>البترودولار</td>
+          <td>نظام مالي عالمي مستقر</td>
+          <td>نظام يتآكل، يحل محله «سيادة المنصات» الرقمية واللوجستية</td>
+        </tr>
+        <tr>
+          <td>الدور الإيراني</td>
+          <td>محور مقاومة أو تهديد إقليمي</td>
+          <td>أداة وظيفية في الهندسة الكبرى، تُزال بعد استنفاد دورها</td>
+        </tr>
+        <tr>
+          <td>المستقبل الإقليمي</td>
+          <td>العودة إلى ما قبل 28 فبراير 2026</td>
+          <td>ولادة «سيادة المنصات» وتجاوز «سيادة الجغرافيا» التقليدية</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>إن الفراغ الجيوسياسي الذي سينتج عن إزاحة إيران كـ «أداة» لن يبقى طويلاً. فالقوى المهيمنة لا تعمل في فراغ، بل تُهيئ البيئة لظهور نظام جديد يتوافق مع مصالحها. الهدنة، في هذا السياق، تمنح الوقت اللازم لترتيب البدائل اللوجستية والسياسية، وتثبيت البنى التحتية للممرات الجديدة، وتحديد الفاعلين الإقليميين الذين سيُسمح لهم بالمشاركة في صياغة قواعد اللعبة الجديدة.</p>
+
+  <h2>خامساً: التناقضات الكبرى — حدود الهندسة الجيوسياسية</h2>
+
+  <p>رغم دقة «نظرية التوظيف الجيوسياسي» في تفسير المشهد، إلا أن الهندسة الكبرى ليست مثالية أو خالية من التناقضات. هناك ثلاثة تناقضات رئيسية قد تفتح «نوافذ» غير مخطط لها:</p>
+
+  <h3>فراغ ما بعد إيران</h3>
+  <p>إن إزالة إيران كـ «أداة» ستخلق فراغاً جيوسياسياً. هذا الفراغ، لا سيما في الجغرافيا التي كانت تسيطر عليها الميليشيات المدعومة من طهران، لن يُملأ تلقائياً بنظام يتوافق مع القواعد الجديدة. فالميليشيات لا تتحول تلقائياً إلى أنظمة براغماتية تقبل بقواعد اللعبة الجديدة. هذا قد يؤدي إلى دورة توظيف جديدة مع فاعلين غير محسوبين، مما يعيد تشكيل دورة التوظيف برمتها.</p>
+
+  <h3>الموقف الهندي المعقد</h3>
+  <p>الهند، التي وقعت على وثيقة IMEC، تتبع سياسة «التعدد المتعمد» في علاقاتها، فلا تقطع علاقاتها مع بكين أو موسكو. هذا التعدد يجعلها عموداً فقرياً هشاً للهندسة الغربية التي تهدف إلى «تطويق» الصين. فإذا أغلقت الهند خياراتها الأخرى، فإنها تفقد فاعليتها كـ «أداة» في هذه الهندسة. هذا التناقض يضع حدوداً لقدرة الهندسة على تحقيق أهدافها بالكامل.</p>
+
+  <h3>الصين كـ «مراقب» يتحول إلى «فاعل»</h3>
+  <p>حتى الآن، تتصرف الصين كـ «مراقب» للهندسة المحيطة بها. لكن عندما يصل «الطوق» إلى درجة الخنق الفعلي، ستتحول الصين من مراقب إلى فاعل. أدواتها المتاحة تشمل تعميق الممرات البديلة عبر إيران وباكستان، وتوسيع حضورها في موانئ المحيط الهندي، وتسريع إنشاء منصات تسوية بديلة للدولار. هذا التدخل الصيني قد يفتح نوافذ غير متوقعة ويحدد الحدود الفعلية للهندسة الجيوسياسية.</p>
+
+  <div class="pull-quote">هذه التناقضات لا تلغي الهندسة الكبرى، بل تحدد حدودها وتفتح نوافذ لما لم يُخطط له. فالتاريخ يفاجئ دائماً من داخل البنية، لا من خارجها.</div>
+
+  <h2>خاتمة: السؤال الصحيح — نحو سيادة معرفية ولوجستية</h2>
+
+  <p>إن الانشغال بـ «صمود الهدنة» هو سؤال يغرق في التفاصيل الإجرائية ويُفوت الصورة الأكبر. السؤال الحقيقي الذي يجب أن يشغل بال العقل الاستراتيجي، لا سيما في المنطقة العربية، هو: <strong>«من الذي سيصيغ قواعد حق المنفعة في الممرات اللوجستية والرقمية بعد هذه الحرب؟ وكيف يتم توظيف الهدنة كأداة في الهندسة الكبرى؟»</strong></p>
+
+  <p>لقد أعطانا الشيباني السؤال الصحيح: «من يملك حق المنفعة في الممر؟» وليس «من يملك الأسطول؟». وأعطانا ابن خلدون ومالك بن نبي الإطار الذي يفسر لماذا لا تستطيع المنطقة العربية الإجابة عن هذا السؤال بمنطقها الخاص. فابن خلدون يرى أن «العصبية» التي تُبنى عليها الدول تتآكل، وأن «الرصيد الداخلي» (Internal Capital) — المتمثل في التراكم المؤسسي والمعرفي والاقتصادي — هو ما يجعل الكيان قادراً على الالتزام من موقع «القدرة» لا من موقع «الحاجة». ويكمل مالك بن نبي هذا التحليل بمفهوم «القابلية للاستعمار» (Colonizability)، حيث لا يحدث الاختراق الخارجي بمجرد وجود قوة راغبة في الاختراق، بل يحتاج إلى شرط بنيوي داخلي يُتيحه.</p>
+
+  <p>الهدنة ليست نهاية الحرب، بل هي «إعادة ضبط» (Reset) لقواعد اللعبة الكبرى. الحرب على إيران لم تُشن لأنها فشلت، بل لأنها «نجحت» في أداء دورها الوظيفي التاريخي، والآن حان وقت استبدال «الأداة الخشنة» بـ «المنصة الناعمة». من يملك «بروتوكول» التشغيل الرقمي واللوجستي، هو من يملك «مفاتيح الحرب» والسلم.</p>
+
+  <div class="pull-quote">وما الهدنة إلا حبرٌ على ورق يُمهد لواقعٍ كُتبت مسودته في نيودلهي وباريس قبل سنوات.</div>
+
+  <p>إن التحدي الأكبر للمنطقة العربية ليس في مراقبة صمود الهدنة، بل في بناء «رصيد داخلي» حقيقي، يُمكّنها من صياغة قواعدها الخاصة، وتقييم الترتيبات بمنطق مستقل، وتقديم الالتزام من موقع القدرة لا الحاجة. هذا الرصيد لا يُنتجه إلا تراكم معرفي ومؤسسي حقيقي، وهو ما يقدمه تحليل التراث — ابن خلدون ومالك بن نبي — في طبقتين متميزتين.</p>
+
+  <!-- REFERENCES -->
+  <div class="references-section">
+    <div class="references-title">المراجع والمصادر</div>
+    <ol class="ref-list">
+      <li>
+        <span class="ref-num">[1]</span>
+        <span>الجزيرة نت. (2026، 9 أبريل). <em>24 ساعة على اتفاق الهدنة.. إليكم أهم ما حدث بأول أيام وقف حرب إيران</em>. <a href="https://www.aljazeera.net" target="_blank" rel="noopener">aljazeera.net</a></span>
+      </li>
+      <li>
+        <span class="ref-num">[2]</span>
+        <span>شعبان، نايف (2026). <em>مفاتيح الحرب: الشيباني وماهان وسيادة المضائق في القرن الحادي والعشرين</em>. منتدى الاستقلال للدراسات السياسية والاستراتيجية، دمشق.</span>
+      </li>
+      <li>
+        <span class="ref-num">[3]</span>
+        <span>المسيري، عبد الوهاب. <em>موسوعة اليهود واليهودية والصهيونية</em>. (مفهوم الوظيفة الموضوعية).</span>
+      </li>
+      <li>
+        <span class="ref-num">[4]</span>
+        <span>شعبان، نايف (2026). <em>اللعبة الكبرى: نظرية التوظيف الجيوسياسي ومرحلة التخلص من الأداة</em>.</span>
+      </li>
+      <li>
+        <span class="ref-num">[5]</span>
+        <span>Mahan, Alfred Thayer. (1890). <em>The Influence of Sea Power Upon History, 1660–1783</em>.</span>
+      </li>
+      <li>
+        <span class="ref-num">[6]</span>
+        <span>Odell, Peter R. (1986). <em>Oil and World Power</em>.</span>
+      </li>
+      <li>
+        <span class="ref-num">[7]</span>
+        <span>Financial Times. (2022, February 28). <em>Western allies freeze Russian central bank assets</em>.</span>
+      </li>
+      <li>
+        <span class="ref-num">[8]</span>
+        <span>ابن خلدون، عبد الرحمن. <em>المقدمة</em>. (مفهوم الانفراد بالملك والظهور بالدولة).</span>
+      </li>
+      <li>
+        <span class="ref-num">[9]</span>
+        <span>بن نبي، مالك. <em>شروط النهضة</em>. (مفهوم القابلية للاستعمار).</span>
+      </li>
+    </ol>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-divider-gold"></div>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-col-title">الكاتب</div>
+        <p>نايف شعبان<br />مدير البحث — مشروع النماذج التراثية العربية التطبيقية<br />منتدى الاستقلال للدراسات السياسية والاستراتيجية — IFSS دمشق<br />بالتعاون مع مركز بلاد الشام للدراسات والأبحاث، لندن</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">حول هذا العمل</div>
+        <p>يُعدّ هذا المقال جزءاً من مشروع بحثي ممتد حول الاستقلالية المعرفية والإطار التحليلي العربي-الإسلامي في فهم الديناميكيات الجيوسياسية المعاصرة.</p>
+      </div>
+    </div>
+
+    <div class="substack-cta">
+      <div class="substack-label">تابع المزيد من التحليلات على</div>
+      <a href="https://naifshaaban.substack.com" target="_blank" rel="noopener" class="substack-link">
+        <span>✦</span>
+        naifshaaban.substack.com
+        <span>✦</span>
+      </a>
+    </div>
+
+    <div class="counter-bar">
+      <span style="font-size:15px;opacity:0.4">👁</span>
+      <span class="counter-label">عدد الزيارات لهذه الصفحة:</span>
+      <span id="visit-count">—</span>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 نايف شعبان — منتدى الاستقلال، دمشق</span>
+      <span>جميع الحقوق محفوظة</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Visit counter — uses countapi.xyz (free static-hosting compatible)
+// Fallback: localStorage counter if API is unavailable
+(function () {
+  var el = document.getElementById('visit-count');
+  var ns = 'ifss-damascus';
+  var key = 'iran-ceasefire-wrong-question-2026';
+
+  fetch('https://api.countapi.xyz/hit/' + ns + '/' + key)
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      if (d && typeof d.value !== 'undefined') {
+        el.textContent = Number(d.value).toLocaleString('ar-EG');
+      }
+    })
+    .catch(function(){
+      // localStorage fallback for offline / cors-blocked environments
+      try {
+        var stored = parseInt(localStorage.getItem('pv_iran_ceasefire') || '0', 10) + 1;
+        localStorage.setItem('pv_iran_ceasefire', stored);
+        el.textContent = stored.toLocaleString('ar-EG');
+      } catch(e) {
+        el.textContent = '—';
+      }
+    });
+})();
+</script>
+
+</body>
+</html>
