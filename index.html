@@ -497,6 +497,85 @@
     [lang="en"] .header-inner { text-align: left; }
     [lang="en"] .article-category { justify-content: flex-start; }
     [lang="en"] .article-meta { justify-content: flex-start; }
+    
+    /* FULL LTR OVERRIDES */
+    [lang="en"] body {
+      direction: ltr !important;
+      text-align: left !important;
+    }
+    [lang="en"] main, [lang="en"] header, [lang="en"] footer, [lang="en"] .hero-inner {
+      text-align: left !important;
+    }
+    [lang="en"] .lead {
+      border-right: none !important;
+      border-left: 3px solid var(--gold) !important;
+      padding-right: 0 !important;
+      padding-left: 24px !important;
+      text-align: left !important;
+    }
+    [lang="en"] h2 {
+      text-align: left !important;
+      padding-bottom: 12px !important;
+    }
+    [lang="en"] h2::after {
+      right: auto !important;
+      left: 0 !important;
+    }
+    [lang="en"] .pull-quote {
+      border-right: none !important;
+      border-left: 4px solid var(--gold) !important;
+      padding: 24px 44px 24px 28px !important;
+      text-align: left !important;
+    }
+    [lang="en"] .pull-quote::before {
+      left: auto !important;
+      right: 16px !important;
+    }
+    [lang="en"] .article-category {
+      flex-direction: row !important;
+      justify-content: flex-start !important;
+    }
+    [lang="en"] .article-category::after {
+      background: linear-gradient(to right, rgba(180,140,40,0.4), transparent) !important;
+    }
+    [lang="en"] .header-divider {
+      background: linear-gradient(to right, var(--gold), transparent) !important;
+      margin-left: 0 !important;
+      margin-right: auto !important;
+    }
+    [lang="en"] .article-meta {
+      justify-content: flex-start !important;
+    }
+    [lang="en"] table {
+      text-align: left !important;
+    }
+    [lang="en"] thead th {
+      text-align: left !important;
+    }
+    [lang="en"] tbody td {
+      text-align: left !important;
+    }
+    [lang="en"] .ref-list li {
+      flex-direction: row !important;
+      text-align: left !important;
+    }
+    [lang="en"] .footer-divider-gold {
+      background: linear-gradient(to left, var(--gold), transparent) !important;
+    }
+    [lang="en"] .footer-bottom {
+      flex-direction: row !important;
+    }
+    [lang="en"] .phase-block-title {
+      flex-direction: row !important;
+      justify-content: flex-start !important;
+    }
+    [lang="en"] p {
+      text-align: left !important;
+    }
+    [lang="en"] .lang-switcher {
+      left: auto !important;
+      right: 20px !important;
+    }
     </style>
 </head>
 <body><button class="lang-switcher" id="langBtn" onclick="toggleLanguage()">English</button>
@@ -748,19 +827,28 @@
       const html = document.documentElement;
       const btn = document.getElementById('langBtn');
       const isAr = html.getAttribute('lang') === 'ar';
-      html.setAttribute('lang', isAr ? 'en' : 'ar');
-      html.setAttribute('dir', isAr ? 'ltr' : 'rtl');
+      
+      const newLang = isAr ? 'en' : 'ar';
+      const newDir = isAr ? 'ltr' : 'rtl';
+      
+      html.setAttribute('lang', newLang);
+      html.setAttribute('dir', newDir);
+      
       btn.textContent = isAr ? 'العربية' : 'English';
       
+      // Update all elements with data-ar/data-en
       document.querySelectorAll('[data-ar]').forEach(el => {
-        el.innerHTML = el.getAttribute('data-' + (isAr ? 'en' : 'ar'));
+        el.innerHTML = el.getAttribute('data-' + newLang);
       });
       
-      // Handle title specifically
+      // Update title
       const titleEl = document.querySelector('title');
-      if (titleEl && titleEl.getAttribute('data-ar')) {
-          document.title = titleEl.getAttribute('data-' + (isAr ? 'en' : 'ar'));
+      if (titleEl && titleEl.getAttribute('data-' + newLang)) {
+          document.title = titleEl.getAttribute('data-' + newLang);
       }
+      
+      // Force body direction just in case
+      document.body.style.direction = newDir;
     }
     </script></body>
 </html>
